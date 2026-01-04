@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amjad Salah Eldin - CV</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        /* line-height: 1; */
+        color: #333;
+        background: white;
+      }
+
+      li {
+        margin-left: 20px;
+      }
+
+      .fwl {
+        font-weight: lighter;
+      }
+      h1 {
+        font-size: 28px !important;
+      }
+
+      .container {
+        max-width: 210mm;
+        margin: 0 auto;
+        /* padding: 20mm; */
+        background: white;
+      }
+
+      .header {
+        text-align: center;
+        /* border-bottom: 3px solid #2c3e50; */
+        /* padding-bottom: 7px; */
+        /* margin-bottom: 8px; */
+      }
+
+      .header h1 {
+        font-size: 32px;
+        color: #000;
+        /* margin-bottom:  8px; */
+        font-weight: 700;
+      }
+
+      .header h2 {
+        font-size: 18px;
+        color: #000;
+        font-weight: 500;
+        /* margin-bottom: 8px; */
+      }
+
+      .contact-info {
+        font-size: 13px;
+        color: #000;
+        /* line-height: 1.3; */
+      }
+
+      /* .section {
+        margin-bottom: 10px;
+      } */
+
+      .section-title {
+        font-size: 20px;
+        color: #000;
+        font-weight: 700;
+        text-transform: capitalize;
+        /* border-bottom: 2px solid #000; */
+        /* padding-bottom: 8px; */
+        /* margin-bottom: 10px; */
+        /* letter-spacing: 1px; */
+      }
+
+      .summary {
+        font-size: 14px;
+        /* line-height: 1.1; */
+        color: #000;
+        text-align: justify;
+      }
+
+      .project,
+      .education-item {
+        /* margin-bottom: 10px; */
+        padding-left: 0;
+      }
+
+      .project-header {
+        display: flex;
+        justify-content: space-between;
+        /* align-items: baseline; */
+        /* margin-bottom: 8px; */
+      }
+
+      .project-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: #000;
+      }
+
+      .project-date {
+        font-size: 13px;
+        color: #000;
+        /* font-style: italic; */
+      }
+
+      .project-type {
+        font-size: 13px;
+        color: #000;
+        font-weight: 600;
+        /* margin-bottom: 10px; */
+      }
+
+      .project-description {
+        font-size: 14px;
+        /* line-height: 1.7; */
+        color: #000;
+        /* margin-bottom: 8px; */
+        text-align: justify;
+      }
+
+      .project-link {
+        font-size: 13px;
+        color: #000;
+      }
+
+      .education-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        /* margin-bottom: 5px; */
+      }
+
+      .education-title {
+        font-size: 15px;
+        font-weight: 700;
+        color: #000;
+      }
+
+      .education-date {
+        font-size: 13px;
+        color: #000;
+        font-style: italic;
+      }
+
+      .education-institution {
+        font-size: 14px;
+        color: #000;
+      }
+
+      .skills-container {
+        display: grid;
+        /* gap: 10px; */
+      }
+
+      .skill-category {
+        padding-left: 0;
+      }
+
+      .skill-title {
+        font-size: 15px;
+        font-weight: 700;
+        color: #000;
+        /* margin-bottom: 8px; */
+      }
+
+      .skill-list {
+        font-size: 14px;
+        /* line-height: 1.7; */
+        color: #000;
+      }
+
+      @media print {
+        body {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        /* .container {
+          padding: 10mm;
+        } */
+      }
+
+      @media screen and (max-width: 768px) {
+        /* .container {
+          padding: 15px;
+        } */
+
+        .project-header,
+        .education-header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        /* .project-date, 
+         .education-date {
+          margin-top: 5px;
+        } */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <h1>Amjad Salah-Eldeen Ahmad</h1>
+        <h2>Angular Frontend Developer</h2>
+        <div class="contact-info">
+          amjad.salahaldeen.ahmad@gmail.com | +20 155 099 2995 | Egypt<br />
+          GitHub:
+          <a href="https://github.com/amjadglory" target="_blank"
+            >https://github.com/amjadglory</a
+          >
+          | LinkedIn:
+          <a
+            href="https://linkedin.com/in/amjad-salah-aldeen-a9643835a"
+            target="_blank"
+            >https://linkedin.com/in/amjad-salah-aldeen-a9643835a</a
+          >
+        </div>
+      </div>
+
+      <!-- Professional Summary -->
+      <div class="section">
+        <h3 class="section-title">Summary</h3>
+        <p class="summary">
+          Ambitious Frontend Developer specializing in Angular, TypeScript, and
+          Tailwind CSS, with strong foundations in HTML, CSS, and JavaScript.
+          Experienced in building responsive, Single Page Applications (SPA)
+          using component-based architecture, API integration, and clean,
+          maintainable code with modern UI/UX design principles.
+        </p>
+      </div>
+
+      <!-- Education -->
+      <div class="section">
+        <h3 class="section-title">Education</h3>
+
+        <div class="education-item">
+          <div class="education-header">
+            <li class="education-title">
+              <span style="font-weight: 400">Frontend Diploma at</span> Route
+              Academy
+            </li>
+            <span class="education-date">(03/2025 - 09/2025)</span>
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-header">
+            <li class="education-title">
+              <span style="font-weight: 400">Web Design Crash Course at</span>
+              NTI (National Telecommunication Institute)
+            </li>
+            <span class="education-date">(09/2024 - 10/2024)</span>
+          </div>
+        </div>
+
+        <div class="education-item">
+          <div class="education-header">
+            <li class="education-title">
+              <span style="font-weight: 400">Bachelor of</span> Physical
+              Education Scuba Diving Department, Alexandria University
+            </li>
+            <span class="education-date">(2014 - 2018)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="section">
+        <h3 class="section-title">Experience</h3>
+
+        <div class="project">
+          <div class="project-header">
+            <span class="project-title">Angular Developer</span>
+            <span class="project-date">(01/09/2025) (Present)</span>
+          </div>
+          <div class="project-type">Freelancer</div>
+          <li class="project-description">
+            building modern web applications with user‑friendly interfaces,
+            responsive design, and custom features, delivering SEO‑friendly
+            solutions that ensure cross‑platform compatibility.
+          </li>
+        </div>
+      </div>
+
+      <!-- Projects  -->
+      <div class="section">
+        <h3 class="section-title">Projects</h3>
+
+        <div class="project">
+          <div class="project-header">
+            <span class="project-title">Boycott Market E-commerce Website</span>
+            <span class="project-date">(28/09/2025)</span>
+          </div>
+          <div class="project-type">Academic Project</div>
+          <p class="project-description">
+            <li>
+              Developed a responsive e-commerce Single Page Application (SPA)
+              using Angular, TypeScript, Tailwind CSS, HTML, and CSS.
+            </li>
+            <li>
+              Implemented component-based architecture following Angular best
+              practices.
+            </li>
+            <li>
+              Built core features including product listing, search
+              functionality, category filtering, and product details pages.
+            </li>
+            <li>
+              Developed shopping cart, wishlist system, and order details
+              functionality.
+            </li>
+            <li>
+              Integrated user authentication and authorization using Angular
+              route guards.
+            </li>
+            <li>
+              Focused on clean, maintainable code and modern UI/UX design
+              principles.
+            </li>
+          </p>
+          <div class="project-link">
+            Repo:
+            <a
+              href="https://github.com/amjadglory/18---E-commerce-route-final-project"
+              target="_blank"
+              >Boycott Market Repo</a
+            >
+          </div>
+          <div class="project-link">
+            Demo:
+            <a
+              href="https://18-e-commerce-route-final-project.vercel.app/
+"
+              target="_blank"
+              >Boycott Market Demo</a
+            >
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="project-header">
+            <span class="project-title">House Fix Company Website</span>
+            <span class="project-date">(04/09/2025)</span>
+          </div>
+          <div class="project-type">Academic Project</div>
+          <p class="project-description">
+            <li>
+              Built a fully responsive company website using HTML, CSS, and
+              Tailwind CSS.
+            </li>
+            <li>Implemented a pixel-perfect UI based on a Figma design.</li>
+            <li>
+              Ensured layout consistency, responsive design, and cross-device
+              compatibility.
+            </li>
+            <li>
+              Applied modern UI/UX principles and clean front-end structure.
+            </li>
+          </p>
+          <div class="project-link">
+            Repo:
+            <a
+              href="https://github.com/amjadglory/017-HouseFix-Tailwind-Figma-Assignment"
+              target="_blank"
+              >House Fix Repo</a
+            >
+          </div>
+          <div class="project-link">
+            Demo:
+            <a
+              href="https://amjadglory.github.io/017-HouseFix-Tailwind-Figma-Assignment/"
+              target="_blank"
+              >House Fix Demo</a
+            >
+          </div>
+        </div>
+
+        <!-- <div class="project">
+          <div class="project-header">
+            <span class="project-title">Simple Angular Portfolio</span>
+            <span class="project-date">(28/07/2025)</span>
+          </div>
+          <div class="project-type">Academic Project</div>
+          <p class="project-description">
+            <li>
+              Developed a responsive portfolio website using Angular,
+              TypeScript, Bootstrap, HTML, and CSS.
+            </li>
+            <li>
+              Applied Angular fundamentals, including components, data binding,
+              and basic routing.
+            </li>
+            <li>
+              Built a Single Page Application (SPA) using component-based
+              design.
+            </li>
+            <li>
+              Strengthened understanding of Angular core concepts and front-end
+              structure.
+            </li>
+          </p>
+          <div class="project-link">
+            Repo:
+            <a
+              href="https://github.com/amjadglory/angular-1
+"
+              target="_blank"
+              >Simple Angular Portfolio Repo</a
+            >
+          </div>
+          <div class="project-link">
+            Demo:
+            <a
+              href="https://angular-1-six.vercel.app/#/home
+"
+              target="_blank"
+              >Simple Angular Portfolio Demo</a
+            >
+          </div>
+        </div> -->
+
+        <div class="project">
+          <div class="project-header">
+            <span class="project-title">Weather Website</span>
+            <span class="project-date">(01/07/2025)</span>
+          </div>
+          <div class="project-type">Academic Project</div>
+          <p class="project-description">
+            <li>
+              Developed a responsive weather web application using JavaScript,
+              HTML, and CSS.
+            </li>
+            <li>
+              Integrated a weather API to fetch and display real-time data.
+            </li>
+            <li>
+              Implemented loading states, error handling, and asynchronous
+              JavaScript logic.
+            </li>
+            <li>
+              Designed a modern glassmorphism UI to enhance user experience.
+            </li>
+            <li>
+              Project was rated as the top project in the Route Academy cohort.
+            </li>
+          </p>
+          <div class="project-link">
+            Repo:
+            <a
+              href="https://github.com/amjadglory/015-WeatherWebsite
+"
+              target="_blank"
+              >Weather Website Repo</a
+            >
+          </div>
+          <div class="project-link">
+            Demo:
+            <a
+              href="https://amjadglory.github.io/015-WeatherWebsite/"
+              target="_blank"
+              >Weather Website Demo</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="section">
+        <h3 class="section-title">Skills</h3>
+        <div class="skills-container">
+          <div class="skill-category">
+            <li class="skill-title">
+              Technical Skills:
+              <span class="skill-list fwl">
+                HTML, CSS, JavaScript, Bootstrap, Tailwind, TypeScript,
+                Flowbite, NG Bootstrap, Angular
+              </span>
+            </li>
+          </div>
+
+          <div class="skill-category">
+            <li class="skill-title">
+              Soft Skills:
+              <span class="skill-list fwl">
+                Time management, Interpersonal communication, Confidence and
+                leadership, Adaptability, Cultural awareness, Effective
+                communication, Problem-solving, Team collaboration
+              </span>
+            </li>
+          </div>
+        </div>
+      </div>
+
+      <!-- langs -->
+      <div class="skill-category">
+        <div class="skill-title">
+          Languages:
+          <span class="skill-list fwl">Arabic - English</span>
+        </div>
+        <div class=""></div>
+      </div>
+    </div>
+
+    <script>
+      // Auto print on load (optional - comment out if not needed)
+      // window.onload = function() { window.print(); }
+    </script>
+  </body>
+</html>
